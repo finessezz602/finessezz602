@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm finessezz602! 👋
 
-<!--
-**finessezz602/finessezz602** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer interested in simple tools and pragmatic development. Based in Malaysia.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>Quick intro</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me: **@finessezz602** on GitHub
+- 📝 I keep notes about pragmatic development
+- 🔭 Currently working on serverless
+- 🌍 Based in Malaysia
+- ⚡ Fun fact: I debug faster with music on
+
+<p align="center">
+  <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=finessezz602&hide_border=true&theme=github" alt="Contribution graph" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=finessezz602&hide_border=true&theme=calm" alt="Commit streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-58a6ff?style=for-the-badge&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-58a6ff?style=for-the-badge&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Node.js-58a6ff?style=for-the-badge&logoColor=white" alt="Node.js" />
+</p>
+
+</details>
+
+<sub>Thanks for stopping by — say hi if something here is useful to you.</sub>
